@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RESILION AI — Interactive Demo (Simulated)</title>
+<meta name="description" content="Interactive simulated demo of the RESILION AI governed recovery assurance loop: run a drill, explore agents, dependencies, pipeline and evidence. Illustrative data only.">
+<link rel="icon" href="assets/shield-full.jpg">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <span class="shield-icon" aria-hidden="true"><img src="assets/shield-full.jpg" alt=""></span>
+      RESILION&nbsp;<span class="ai">AI</span>
+    </a>
+    <span class="demo-badge" title="All data on this page is simulated for illustration">SIMULATED DEMO</span>
+    <nav class="links" aria-label="Demo sections">
+      <a href="#simulator">Drill simulator</a><a href="#workflow">Workflow</a><a href="#agents">Agents</a>
+      <a href="#deps">Dependencies</a><a href="#dashboard">Dashboard</a><a href="#evidence">Evidence</a>
+    </nav>
+    <a class="btn" href="index.html#pilot">Request a pilot discussion</a>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero dark demo-hero">
+  <div class="wrap">
+    <p class="kicker">Interactive demo · Illustrative simulation</p>
+    <h1>Run a recovery drill. Watch the agents argue with each other.</h1>
+    <p class="lead">Everything below is a <strong>simulation built from the PRD’s example</strong> — no live systems are touched. Pick a scenario, approve the plan at the gate, and see exactly how RESILION AI executes, challenges, verifies and judges a recovery.</p>
+  </div>
+</div>
+
+<!-- 1 SIMULATOR -->
+<section id="simulator" aria-labelledby="sim-h">
+  <div class="wrap">
+    <p class="kicker">Live drill simulator</p>
+    <h2 id="sim-h">The governed loop, end to end</h2>
+    <p class="lead">Eight stages. One approval gate. One abort button that always works. Try aborting mid-drill — the verdict, evidence and remediation record still happen honestly.</p>
+
+    <div class="controls card">
+      <label for="scenario">Failure scenario
+        <select id="scenario">
+          <option value="region">Primary region unavailable — Customer Order Management (Tier 1)</option>
+          <option value="restore">Backup restore test — Payments Database (Tier 1)</option>
+          <option value="ransomware">Ransomware recovery, clean room — Customer Data Platform (Tier 1)</option>
+          <option value="corruption">Logical data corruption — Claims Service (Tier 2)</option>
+        </select>
+      </label>
+      <div class="btn-row">
+        <button type="button" class="btn sim-btn" id="runBtn">▶ Start drill</button>
+        <button type="button" class="btn sim-btn approve" id="approveBtn" disabled>✓ Approve plan (Tier 2 gate)</button>
+        <button type="button" class="btn sim-btn abort" id="abortBtn" disabled>■ Abort drill</button>
+        <button type="button" class="btn sim-btn ghost-dark" id="resetBtn">↺ Reset</button>
+      </div>
+      <p class="sim-note" id="scenarioMeta" aria-live="polite"></p>
+    </div>
+
+    <ol class="stepper" id="stepper" aria-label="Drill stages"></ol>
+
+    <div class="sim-grid">
+      <div class="console card" aria-labelledby="console-h">
+        <h3 id="console-h">Drill console <span class="live-dot" id="liveDot" aria-hidden="true"></span></h3>
+        <div class="console-log" id="consoleLog" role="log" aria-live="polite" aria-label="Drill execution log"></div>
+      </div>
+      <div class="card metrics" aria-labelledby="metrics-h">
+        <h3 id="metrics-h">Measured objectives</h3>
+        <p class="mrow"><span>Simulated clock</span><b id="mClock">00:00</b></p>
+        <p class="mrow"><span>RTO elapsed vs target <span id="mRtoTarget"></span></span><b id="mRto">—</b></p>
+        <div class="bar" role="img" aria-label="RTO progress bar"><span id="rtoBar"></span></div>
+        <p class="mrow"><span>RPO (data-loss window)</span><b id="mRpo">—</b></p>
+        <p class="mrow"><span>Acceptance checks passed</span><b id="mChecks">0 / 0</b></p>
+        <p class="mrow"><span>Evidence items captured</span><b id="mEvidence">0</b></p>
+        <p class="mrow"><span>Active agent</span><b id="mAgent">—</b></p>
+        <div class="verdict is-idle" id="verdict" role="status">Not started — choose a scenario and press “Start drill”.</div>
+      </div>
+    </div>
+    <p class="fine-print">Simulated timings are compressed for demo purposes. The region scenario mirrors the PRD §20 example (target RTO 90 / RPO 15 min, measured 74 / 8, one DNS gap found → “Ready with Conditions”).</p>
+  </div>
+</section>
+
+<!-- 2 WORKFLOW / PIPELINE -->
+<section id="workflow" aria-labelledby="wf-h" style="background:#fff">
+  <div class="wrap">
+    <p class="kicker">Workflow &amp; pipeline</p>
+    <h2 id="wf-h">From trigger to evidence pack — click each step</h2>
+    <img class="loop-img" src="assets/loop-diagram.png" alt="RESILION AI Governed Recovery Assurance Loop: 01 Understand, 02 Decompose, 03 Plan, 04 Execute, 05 Challenge, 06 Verify, 07 Refine, 08 Final Gate. Every execution produces evidence; failed gates trigger remediation, re-planning, and controlled re-test.">
+    <div class="pills" id="pipePills" role="tablist" aria-label="End-to-end pipeline steps"></div>
+    <div class="card pipe-detail" id="pipeDetail" role="tabpanel" aria-live="polite"></div>
+    <details>
+      <summary>Decision logic: what happens when something looks wrong?</summary>
+      <ul>
+        <li><strong>Scope or authorisation unclear</strong> → stop before execution; ask the owner.</li>
+        <li><strong>Preflight finds production risk / no abort path</strong> → drill blocked; a readiness gap is created.</li>
+        <li><strong>High-impact or destructive action</strong> → formal change approval + dual control; no agent self-approval.</li>
+        <li><strong>Execution deviates from plan</strong> → pause/abort, preserve evidence, notify responders.</li>
+        <li><strong>Restore works but data or business checks fail</strong> → recovery marked failed/partial — never green on infrastructure alone.</li>
+        <li><strong>Challenge agent finds a credible counterexample</strong> → back to Plan/Execute/Verify; the Final Gate stays closed.</li>
+        <li><strong>All assertions pass, evidence valid</strong> → scoped assurance result with limits, evidence age and sign-off.</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<!-- 3 AGENTS -->
+<section id="agents" aria-labelledby="ag-h">
+  <div class="wrap">
+    <p class="kicker">Agent architecture</p>
+    <h2 id="ag-h">15 agents, one orchestrator, one policy plane above them all</h2>
+    <p class="lead">Click any agent to see its job, outputs and guardrails. Agents exchange typed plans, findings and evidence references — never unrestricted commands — and none can override the deterministic Policy / Safety Control Plane.</p>
+    <div class="arch-diagram" aria-hidden="true">
+      <div class="arch-box policy">🛡 Policy / Safety Control Plane<span>Authorisation · blast radius · reversibility · risk — evaluated for every proposed action</span></div>
+      <div class="arch-arrow">▲ ▼</div>
+      <div class="arch-box orch">Resilience Orchestrator<span>Workflow state · task assignment · retries · escalation</span></div>
+    </div>
+    <div class="agent-btns" id="agentBtns" role="group" aria-label="Agents"></div>
+    <div class="card agent-detail" id="agentDetail" aria-live="polite" tabindex="-1"></div>
+  </div>
+</section>
+
+<!-- 4 DEPENDENCIES -->
+<section id="deps" aria-labelledby="dep-h" style="background:#fff">
+  <div class="wrap">
+    <p class="kicker">Dependency explorer</p>
+    <h2 id="dep-h">Why “the server recovered” isn’t enough</h2>
+    <p class="lead">Click a component of the Order Management service. Highlighted paths must all recover for the business journey to work — including the DNS dependency the Challenge agent caught in the PRD example.</p>
+    <div class="sim-grid">
+      <div class="card graph-card">
+        <svg id="depGraph" viewBox="0 0 640 420" role="img" aria-label="Dependency graph for Customer Order Management"></svg>
+      </div>
+      <div class="card" id="depDetail" aria-live="polite" tabindex="-1">
+        <h3>Select a component</h3>
+        <p>Try <strong>DNS</strong> — the dependency missing from the original runbook — or <strong>Identity</strong>, a classic single point of failure.</p>
+      </div>
+    </div>
+    <div class="node-btns" id="nodeBtns" role="group" aria-label="Components (keyboard alternative to the graph)"></div>
+  </div>
+</section>
+
+<!-- 5 DASHBOARD -->
+<section id="dashboard" aria-labelledby="dash-h">
+  <div class="wrap">
+    <p class="kicker">Assurance dashboard (simulated)</p>
+    <h2 id="dash-h">No magic score — dimensions, evidence age, honest statuses</h2>
+    <div class="btn-row" id="svcBtns" role="group" aria-label="Services"></div>
+    <div class="card dash-card" id="dashCard" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- 6 SAFETY -->
+<section id="safety" aria-labelledby="safe-h" style="background:#fff">
+  <div class="wrap">
+    <p class="kicker">Safety &amp; autonomy explorer</p>
+    <h2 id="safe-h">How much may an agent do alone? Slide to find out.</h2>
+    <label class="tier-label" for="tierRange">Autonomy tier: <b id="tierName">Tier 2 — Execute bounded test</b>
+      <input type="range" id="tierRange" min="0" max="4" step="1" value="2" aria-describedby="tierDetail">
+    </label>
+    <div class="tier-track" id="tierTrack" aria-hidden="true"></div>
+    <div class="card" id="tierDetail" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- 7 EVIDENCE -->
+<section id="evidence" aria-labelledby="ev-h">
+  <div class="wrap">
+    <p class="kicker">Evidence &amp; verification</p>
+    <h2 id="ev-h">Every claim links to a receipt</h2>
+    <p class="lead">A simulated evidence manifest for the region drill. Press regenerate to see a new run ID and integrity hashes — in the real platform these chains make reports tamper-evident and reproducible.</p>
+    <p class="backend-status" id="backendStatus" role="status">Synthetic backend: checking…</p>
+    <div class="table-scroll">
+      <table>
+        <caption id="evCaption">Evidence manifest — Order Management region drill</caption>
+        <thead><tr><th scope="col">Evidence item</th><th scope="col">Source</th><th scope="col">Captured</th><th scope="col">Integrity hash (simulated)</th><th scope="col">Verification</th></tr></thead>
+        <tbody id="evBody"></tbody>
+      </table>
+    </div>
+    <p><button type="button" class="btn sim-btn" id="evRegen">↻ Regenerate manifest (simulated)</button></p>
+    <figure class="ev-img">
+      <img src="assets/dr-service.jpg" alt="Illustration: servers on fire on the left, a glowing shield protecting healthy cloud servers on the right, labelled DR SERVICE">
+      <figcaption>Artwork, not a screenshot: this demo simulates the PRD’s product concept (v1.0). No customer systems, results or live telemetry are shown.</figcaption>
+    </figure>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Like what the drill showed?</h2>
+    <p>A pilot starts with one critical service and one end-to-end isolated restore drill — then hands you the evidence pack.</p>
+    <p><a class="btn" href="index.html#pilot">Request a pilot discussion</a> · <a class="btn ghost" href="index.html">Read the introduction</a></p>
+    <p class="fine">RESILION AI interactive demo — simulated data based on Product Requirements Document v1.0. Illustrative timings and hashes are labelled as such; they are not measurements. Assurance in the real product is scoped to tested scenarios and evidence, not a guarantee of recovery.</p>
+  </div>
+</footer>
+<script src="demo.js"></script>
+</body>
+</html>

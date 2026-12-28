@@ -1,0 +1,766 @@
+{
+  "generatedAt": "2026-12-27T14:54:07+00:00",
+  "seed": 20261227,
+  "simulated": true,
+  "services": [
+    {
+      "id": "order",
+      "name": "Customer Order Management \u00b7 Tier 1",
+      "status": "Ready with Conditions",
+      "rtoT": 90,
+      "rtoM": 74,
+      "rpoT": 15,
+      "rpoM": 8,
+      "age": 12,
+      "gaps": [
+        "DNS step missing from runbook v14 \u2014 fix owned, retest scheduled (due 7 days)."
+      ],
+      "dimensions": {
+        "Recovery execution": 74,
+        "Data recoverability": 87,
+        "Service recovery": 72,
+        "RTO attainment": 65,
+        "RPO attainment": 73,
+        "Dependency coverage": 76,
+        "Evidence freshness": 72,
+        "Governance readiness": 81
+      }
+    },
+    {
+      "id": "pay",
+      "name": "Payments Database \u00b7 Tier 1",
+      "status": "Proven Ready",
+      "rtoT": 120,
+      "rtoM": 96,
+      "rpoT": 30,
+      "rpoM": 12,
+      "age": 6,
+      "gaps": [
+        "No material gaps. Next validation scheduled inside the assurance cadence."
+      ],
+      "dimensions": {
+        "Recovery execution": 94,
+        "Data recoverability": 96,
+        "Service recovery": 87,
+        "RTO attainment": 92,
+        "RPO attainment": 97,
+        "Dependency coverage": 99,
+        "Evidence freshness": 94,
+        "Governance readiness": 91
+      }
+    },
+    {
+      "id": "claims",
+      "name": "Claims Service \u00b7 Tier 2",
+      "status": "Recovery Failed",
+      "rtoT": 180,
+      "rtoM": 212,
+      "rpoT": 60,
+      "rpoM": 58,
+      "age": 3,
+      "gaps": [
+        "Downstream reconciliation failed after point-in-time recovery \u2014 compensation step to be added (due 5 days).",
+        "RTO missed: 212 min vs 180 target. RPO met (58/60) \u2014 reported independently."
+      ],
+      "dimensions": {
+        "Recovery execution": 37,
+        "Data recoverability": 64,
+        "Service recovery": 35,
+        "RTO attainment": 53,
+        "RPO attainment": 46,
+        "Dependency coverage": 50,
+        "Evidence freshness": 53,
+        "Governance readiness": 50
+      }
+    },
+    {
+      "id": "crm",
+      "name": "CRM Platform \u00b7 Tier 2",
+      "status": "Not Proven",
+      "rtoT": 120,
+      "rtoM": null,
+      "rpoT": 45,
+      "rpoM": null,
+      "age": 214,
+      "gaps": [
+        "Last successful drill evidence is 214 days old \u2014 confidence has decayed below the assurance cadence.",
+        "RTO/RPO have never been measured for this service. A baseline isolated restore drill is the first remediation."
+      ],
+      "dimensions": {
+        "Recovery execution": 27,
+        "Data recoverability": 18,
+        "Service recovery": 0,
+        "RTO attainment": 1,
+        "RPO attainment": 7,
+        "Dependency coverage": 12,
+        "Evidence freshness": 3,
+        "Governance readiness": 30
+      }
+    },
+    {
+      "id": "identity",
+      "name": "Identity & Access Platform \u00b7 Tier 1",
+      "status": "Proven Ready",
+      "rtoT": 60,
+      "rtoM": 49,
+      "rpoT": 15,
+      "rpoM": 11,
+      "age": 10,
+      "gaps": [
+        "No material gaps. Next validation scheduled inside the assurance cadence."
+      ],
+      "dimensions": {
+        "Recovery execution": 88,
+        "Data recoverability": 98,
+        "Service recovery": 90,
+        "RTO attainment": 89,
+        "RPO attainment": 93,
+        "Dependency coverage": 91,
+        "Evidence freshness": 87,
+        "Governance readiness": 99
+      }
+    },
+    {
+      "id": "billing",
+      "name": "Customer Billing \u00b7 Tier 1",
+      "status": "Ready with Conditions",
+      "rtoT": 120,
+      "rtoM": 68,
+      "rpoT": 30,
+      "rpoM": 14,
+      "age": 17,
+      "gaps": [
+        "One scoped caveat remains open with an owner and due date; retest scheduled."
+      ],
+      "dimensions": {
+        "Recovery execution": 71,
+        "Data recoverability": 75,
+        "Service recovery": 64,
+        "RTO attainment": 72,
+        "RPO attainment": 63,
+        "Dependency coverage": 78,
+        "Evidence freshness": 65,
+        "Governance readiness": 78
+      }
+    },
+    {
+      "id": "warehouse",
+      "name": "Data Warehouse \u00b7 Tier 2",
+      "status": "Recovery Failed",
+      "rtoT": 480,
+      "rtoM": 598,
+      "rpoT": 240,
+      "rpoM": 196,
+      "age": 5,
+      "gaps": [
+        "A critical assertion failed in the last drill; remediation and retest are tracked."
+      ],
+      "dimensions": {
+        "Recovery execution": 41,
+        "Data recoverability": 36,
+        "Service recovery": 40,
+        "RTO attainment": 47,
+        "RPO attainment": 32,
+        "Dependency coverage": 44,
+        "Evidence freshness": 51,
+        "Governance readiness": 25
+      }
+    },
+    {
+      "id": "hrportal",
+      "name": "HR Shared Services Portal \u00b7 Tier 3",
+      "status": "Proven Ready",
+      "rtoT": 1440,
+      "rtoM": 1049,
+      "rpoT": 720,
+      "rpoM": 428,
+      "age": 22,
+      "gaps": [
+        "No material gaps. Next validation scheduled inside the assurance cadence."
+      ],
+      "dimensions": {
+        "Recovery execution": 91,
+        "Data recoverability": 85,
+        "Service recovery": 87,
+        "RTO attainment": 91,
+        "RPO attainment": 91,
+        "Dependency coverage": 91,
+        "Evidence freshness": 99,
+        "Governance readiness": 85
+      }
+    },
+    {
+      "id": "network",
+      "name": "Network Core Services \u00b7 Tier 1",
+      "status": "Proven Ready",
+      "rtoT": 240,
+      "rtoM": 158,
+      "rpoT": 60,
+      "rpoM": 24,
+      "age": 37,
+      "gaps": [
+        "No material gaps. Next validation scheduled inside the assurance cadence."
+      ],
+      "dimensions": {
+        "Recovery execution": 99,
+        "Data recoverability": 98,
+        "Service recovery": 90,
+        "RTO attainment": 91,
+        "RPO attainment": 96,
+        "Dependency coverage": 92,
+        "Evidence freshness": 99,
+        "Governance readiness": 96
+      }
+    },
+    {
+      "id": "mobileapi",
+      "name": "Mobile Banking API \u00b7 Tier 1",
+      "status": "Ready with Conditions",
+      "rtoT": 180,
+      "rtoM": 118,
+      "rpoT": 45,
+      "rpoM": 29,
+      "age": 19,
+      "gaps": [
+        "One scoped caveat remains open with an owner and due date; retest scheduled."
+      ],
+      "dimensions": {
+        "Recovery execution": 70,
+        "Data recoverability": 75,
+        "Service recovery": 75,
+        "RTO attainment": 83,
+        "RPO attainment": 68,
+        "Dependency coverage": 65,
+        "Evidence freshness": 68,
+        "Governance readiness": 75
+      }
+    },
+    {
+      "id": "docs",
+      "name": "Document Management \u00b7 Tier 2",
+      "status": "Not Proven",
+      "rtoT": 480,
+      "rtoM": null,
+      "rpoT": 240,
+      "rpoM": null,
+      "age": 289,
+      "gaps": [
+        "Evidence is stale or missing; a baseline isolated drill is the first remediation."
+      ],
+      "dimensions": {
+        "Recovery execution": 31,
+        "Data recoverability": 7,
+        "Service recovery": 30,
+        "RTO attainment": 1,
+        "RPO attainment": 2,
+        "Dependency coverage": 16,
+        "Evidence freshness": 2,
+        "Governance readiness": 16
+      }
+    },
+    {
+      "id": "supply",
+      "name": "Supply Chain Planning \u00b7 Tier 2",
+      "status": "Not Proven",
+      "rtoT": 720,
+      "rtoM": null,
+      "rpoT": 360,
+      "rpoM": null,
+      "age": 170,
+      "gaps": [
+        "Evidence is stale or missing; a baseline isolated drill is the first remediation."
+      ],
+      "dimensions": {
+        "Recovery execution": 20,
+        "Data recoverability": 48,
+        "Service recovery": 18,
+        "RTO attainment": 1,
+        "RPO attainment": 6,
+        "Dependency coverage": 43,
+        "Evidence freshness": 2,
+        "Governance readiness": 38
+      }
+    }
+  ],
+  "drillRuns": [
+    {
+      "runId": "DR-20261227-1000",
+      "serviceId": "docs",
+      "scenario": "Infrastructure loss",
+      "outcome": "Proven Ready",
+      "durationMin": 214,
+      "startedAt": "2026-10-29T02:54:06+00:00",
+      "evidenceItems": 40,
+      "hash": "sha256:79fb281d499d39cf6da7\u2026"
+    },
+    {
+      "runId": "DR-20261227-1001",
+      "serviceId": "identity",
+      "scenario": "Backup restore test",
+      "outcome": "Proven Ready",
+      "durationMin": 75,
+      "startedAt": "2026-08-06T20:54:06+00:00",
+      "evidenceItems": 22,
+      "hash": "sha256:05fd8a8e45fd5ad1ab27\u2026"
+    },
+    {
+      "runId": "DR-20261227-1002",
+      "serviceId": "pay",
+      "scenario": "Third-party / SaaS failure",
+      "outcome": "Proven Ready",
+      "durationMin": 189,
+      "startedAt": "2026-09-26T17:54:06+00:00",
+      "evidenceItems": 13,
+      "hash": "sha256:443dfc540a6fde682be1\u2026"
+    },
+    {
+      "runId": "DR-20261227-1003",
+      "serviceId": "network",
+      "scenario": "Infrastructure loss",
+      "outcome": "Proven Ready",
+      "durationMin": 108,
+      "startedAt": "2026-09-16T13:54:06+00:00",
+      "evidenceItems": 24,
+      "hash": "sha256:8e639451722dd93198e8\u2026"
+    },
+    {
+      "runId": "DR-20261227-1004",
+      "serviceId": "identity",
+      "scenario": "Backup restore test",
+      "outcome": "Proven Ready",
+      "durationMin": 86,
+      "startedAt": "2026-08-10T01:54:06+00:00",
+      "evidenceItems": 15,
+      "hash": "sha256:dd0a22a40d3685b041b3\u2026"
+    },
+    {
+      "runId": "DR-20261227-1005",
+      "serviceId": "identity",
+      "scenario": "Regional outage",
+      "outcome": "Proven Ready",
+      "durationMin": 118,
+      "startedAt": "2026-12-16T06:54:06+00:00",
+      "evidenceItems": 31,
+      "hash": "sha256:ee838c4cd3198b0d194e\u2026"
+    },
+    {
+      "runId": "DR-20261227-1006",
+      "serviceId": "identity",
+      "scenario": "Third-party / SaaS failure",
+      "outcome": "Proven Ready",
+      "durationMin": 83,
+      "startedAt": "2026-10-15T01:54:06+00:00",
+      "evidenceItems": 30,
+      "hash": "sha256:6a91917aecd3c39d4dc9\u2026"
+    },
+    {
+      "runId": "DR-20261227-1007",
+      "serviceId": "docs",
+      "scenario": "Backup restore test",
+      "outcome": "Proven Ready",
+      "durationMin": 297,
+      "startedAt": "2026-11-14T20:54:06+00:00",
+      "evidenceItems": 27,
+      "hash": "sha256:c54813c80dac9cbf9cb6\u2026"
+    },
+    {
+      "runId": "DR-20261227-1008",
+      "serviceId": "identity",
+      "scenario": "Backup restore test",
+      "outcome": "Proven Ready",
+      "durationMin": 230,
+      "startedAt": "2026-07-23T11:54:06+00:00",
+      "evidenceItems": 24,
+      "hash": "sha256:bd909ef16d6fbe7d8da3\u2026"
+    },
+    {
+      "runId": "DR-20261227-1009",
+      "serviceId": "order",
+      "scenario": "Data corruption recovery",
+      "outcome": "Proven Ready",
+      "durationMin": 247,
+      "startedAt": "2026-08-13T05:54:06+00:00",
+      "evidenceItems": 22,
+      "hash": "sha256:2f50bbc15c228f1e413b\u2026"
+    },
+    {
+      "runId": "DR-20261227-1010",
+      "serviceId": "identity",
+      "scenario": "Third-party / SaaS failure",
+      "outcome": "Ready with Conditions",
+      "durationMin": 265,
+      "startedAt": "2026-12-23T03:54:06+00:00",
+      "evidenceItems": 13,
+      "hash": "sha256:ae7d11c7fca83f9a2a7f\u2026"
+    },
+    {
+      "runId": "DR-20261227-1011",
+      "serviceId": "crm",
+      "scenario": "Infrastructure loss",
+      "outcome": "Recovery Failed",
+      "durationMin": 34,
+      "startedAt": "2026-11-12T16:54:06+00:00",
+      "evidenceItems": 22,
+      "hash": "sha256:989bb44b8c87b6f80258\u2026"
+    },
+    {
+      "runId": "DR-20261227-1012",
+      "serviceId": "billing",
+      "scenario": "Third-party / SaaS failure",
+      "outcome": "Proven Ready",
+      "durationMin": 134,
+      "startedAt": "2026-07-01T08:54:06+00:00",
+      "evidenceItems": 20,
+      "hash": "sha256:4855caae8cfd6bff854f\u2026"
+    },
+    {
+      "runId": "DR-20261227-1013",
+      "serviceId": "order",
+      "scenario": "Infrastructure loss",
+      "outcome": "Proven Ready",
+      "durationMin": 291,
+      "startedAt": "2026-11-06T20:54:06+00:00",
+      "evidenceItems": 8,
+      "hash": "sha256:3f706f11fe429d7235ba\u2026"
+    },
+    {
+      "runId": "DR-20261227-1014",
+      "serviceId": "mobileapi",
+      "scenario": "Infrastructure loss",
+      "outcome": "Ready with Conditions",
+      "durationMin": 289,
+      "startedAt": "2026-08-14T02:54:06+00:00",
+      "evidenceItems": 36,
+      "hash": "sha256:39e5504a9c0be5e54174\u2026"
+    },
+    {
+      "runId": "DR-20261227-1015",
+      "serviceId": "mobileapi",
+      "scenario": "Identity disruption",
+      "outcome": "Ready with Conditions",
+      "durationMin": 242,
+      "startedAt": "2026-10-15T14:54:06+00:00",
+      "evidenceItems": 34,
+      "hash": "sha256:1ef5355508fbdb7fd3e7\u2026"
+    },
+    {
+      "runId": "DR-20261227-1016",
+      "serviceId": "crm",
+      "scenario": "Infrastructure loss",
+      "outcome": "Proven Ready",
+      "durationMin": 168,
+      "startedAt": "2026-08-13T16:54:06+00:00",
+      "evidenceItems": 13,
+      "hash": "sha256:213b3302251b1360dfcc\u2026"
+    },
+    {
+      "runId": "DR-20261227-1017",
+      "serviceId": "crm",
+      "scenario": "Backup restore test",
+      "outcome": "Proven Ready",
+      "durationMin": 177,
+      "startedAt": "2026-07-01T04:54:06+00:00",
+      "evidenceItems": 14,
+      "hash": "sha256:76ab8d14833827d1ffbb\u2026"
+    },
+    {
+      "runId": "DR-20261227-1018",
+      "serviceId": "pay",
+      "scenario": "Third-party / SaaS failure",
+      "outcome": "Proven Ready",
+      "durationMin": 24,
+      "startedAt": "2026-11-03T10:54:06+00:00",
+      "evidenceItems": 22,
+      "hash": "sha256:fcc36554962c99f690a3\u2026"
+    },
+    {
+      "runId": "DR-20261227-1019",
+      "serviceId": "billing",
+      "scenario": "Ransomware recovery (clean room)",
+      "outcome": "Ready with Conditions",
+      "durationMin": 42,
+      "startedAt": "2026-11-22T23:54:06+00:00",
+      "evidenceItems": 9,
+      "hash": "sha256:fc6ec8dcb3037aa278cb\u2026"
+    },
+    {
+      "runId": "DR-20261227-1020",
+      "serviceId": "warehouse",
+      "scenario": "Data corruption recovery",
+      "outcome": "Ready with Conditions",
+      "durationMin": 180,
+      "startedAt": "2026-10-13T19:54:06+00:00",
+      "evidenceItems": 15,
+      "hash": "sha256:d2ff090cfe89f157dffa\u2026"
+    },
+    {
+      "runId": "DR-20261227-1021",
+      "serviceId": "warehouse",
+      "scenario": "Ransomware recovery (clean room)",
+      "outcome": "Ready with Conditions",
+      "durationMin": 115,
+      "startedAt": "2026-08-17T10:54:06+00:00",
+      "evidenceItems": 19,
+      "hash": "sha256:5da1d95c616aeddacee4\u2026"
+    },
+    {
+      "runId": "DR-20261227-1022",
+      "serviceId": "supply",
+      "scenario": "Backup restore test",
+      "outcome": "Ready with Conditions",
+      "durationMin": 242,
+      "startedAt": "2026-08-04T21:54:06+00:00",
+      "evidenceItems": 31,
+      "hash": "sha256:42460d78041fa3b84c20\u2026"
+    },
+    {
+      "runId": "DR-20261227-1023",
+      "serviceId": "hrportal",
+      "scenario": "Data corruption recovery",
+      "outcome": "Not Proven",
+      "durationMin": 115,
+      "startedAt": "2026-07-06T12:54:06+00:00",
+      "evidenceItems": 11,
+      "hash": "sha256:372df496fd77f52467b0\u2026"
+    },
+    {
+      "runId": "DR-20261227-1024",
+      "serviceId": "supply",
+      "scenario": "Business process continuity",
+      "outcome": "Not Proven",
+      "durationMin": 104,
+      "startedAt": "2026-08-28T22:54:06+00:00",
+      "evidenceItems": 22,
+      "hash": "sha256:2d65c12d4ec3ea273f16\u2026"
+    },
+    {
+      "runId": "DR-20261227-1025",
+      "serviceId": "network",
+      "scenario": "Third-party / SaaS failure",
+      "outcome": "Not Proven",
+      "durationMin": 51,
+      "startedAt": "2026-11-07T08:54:06+00:00",
+      "evidenceItems": 27,
+      "hash": "sha256:dd41f778953c65ab2321\u2026"
+    },
+    {
+      "runId": "DR-20261227-1026",
+      "serviceId": "identity",
+      "scenario": "Backup restore test",
+      "outcome": "Ready with Conditions",
+      "durationMin": 171,
+      "startedAt": "2026-12-18T12:54:06+00:00",
+      "evidenceItems": 38,
+      "hash": "sha256:df6cd93fa80172f3c548\u2026"
+    },
+    {
+      "runId": "DR-20261227-1027",
+      "serviceId": "pay",
+      "scenario": "Identity disruption",
+      "outcome": "Ready with Conditions",
+      "durationMin": 298,
+      "startedAt": "2026-11-11T22:54:06+00:00",
+      "evidenceItems": 24,
+      "hash": "sha256:a047a69ccc2aebbf0734\u2026"
+    },
+    {
+      "runId": "DR-20261227-1028",
+      "serviceId": "billing",
+      "scenario": "Ransomware recovery (clean room)",
+      "outcome": "Ready with Conditions",
+      "durationMin": 36,
+      "startedAt": "2026-12-08T10:54:06+00:00",
+      "evidenceItems": 42,
+      "hash": "sha256:98340fa5302956780b6f\u2026"
+    },
+    {
+      "runId": "DR-20261227-1029",
+      "serviceId": "network",
+      "scenario": "Third-party / SaaS failure",
+      "outcome": "Proven Ready",
+      "durationMin": 190,
+      "startedAt": "2026-10-18T06:54:06+00:00",
+      "evidenceItems": 12,
+      "hash": "sha256:371c7be38e0a5d26669e\u2026"
+    },
+    {
+      "runId": "DR-20261227-1030",
+      "serviceId": "order",
+      "scenario": "Data corruption recovery",
+      "outcome": "Proven Ready",
+      "durationMin": 194,
+      "startedAt": "2026-07-12T20:54:06+00:00",
+      "evidenceItems": 17,
+      "hash": "sha256:0c52bc3ee501ba940fe3\u2026"
+    },
+    {
+      "runId": "DR-20261227-1031",
+      "serviceId": "identity",
+      "scenario": "Data corruption recovery",
+      "outcome": "Not Proven",
+      "durationMin": 32,
+      "startedAt": "2026-09-21T20:54:06+00:00",
+      "evidenceItems": 15,
+      "hash": "sha256:b4fdd89eb6c61cc7d322\u2026"
+    },
+    {
+      "runId": "DR-20261227-1032",
+      "serviceId": "claims",
+      "scenario": "Regional outage",
+      "outcome": "Proven Ready",
+      "durationMin": 208,
+      "startedAt": "2026-09-11T07:54:06+00:00",
+      "evidenceItems": 17,
+      "hash": "sha256:c0231f137ef20e6a5673\u2026"
+    },
+    {
+      "runId": "DR-20261227-1033",
+      "serviceId": "pay",
+      "scenario": "Backup restore test",
+      "outcome": "Proven Ready",
+      "durationMin": 181,
+      "startedAt": "2026-11-24T11:54:06+00:00",
+      "evidenceItems": 14,
+      "hash": "sha256:470dfefcfb8520448ac0\u2026"
+    },
+    {
+      "runId": "DR-20261227-1034",
+      "serviceId": "network",
+      "scenario": "Backup restore test",
+      "outcome": "Proven Ready",
+      "durationMin": 156,
+      "startedAt": "2026-11-11T01:54:06+00:00",
+      "evidenceItems": 37,
+      "hash": "sha256:3b0e3aa6af6c87d27a65\u2026"
+    },
+    {
+      "runId": "DR-20261227-1035",
+      "serviceId": "network",
+      "scenario": "Network / DNS failure",
+      "outcome": "Ready with Conditions",
+      "durationMin": 197,
+      "startedAt": "2026-07-31T03:54:06+00:00",
+      "evidenceItems": 37,
+      "hash": "sha256:88659c570ab1a057d9d5\u2026"
+    },
+    {
+      "runId": "DR-20261227-1036",
+      "serviceId": "billing",
+      "scenario": "Business process continuity",
+      "outcome": "Ready with Conditions",
+      "durationMin": 131,
+      "startedAt": "2026-08-16T22:54:06+00:00",
+      "evidenceItems": 15,
+      "hash": "sha256:ce2cc49012bfdda48978\u2026"
+    },
+    {
+      "runId": "DR-20261227-1037",
+      "serviceId": "order",
+      "scenario": "Third-party / SaaS failure",
+      "outcome": "Ready with Conditions",
+      "durationMin": 186,
+      "startedAt": "2026-08-27T14:54:06+00:00",
+      "evidenceItems": 39,
+      "hash": "sha256:a4126fe81b8e4c59f18b\u2026"
+    },
+    {
+      "runId": "DR-20261227-1038",
+      "serviceId": "pay",
+      "scenario": "Ransomware recovery (clean room)",
+      "outcome": "Proven Ready",
+      "durationMin": 258,
+      "startedAt": "2026-09-09T20:54:06+00:00",
+      "evidenceItems": 8,
+      "hash": "sha256:9b2132062f3a4630e732\u2026"
+    },
+    {
+      "runId": "DR-20261227-1039",
+      "serviceId": "claims",
+      "scenario": "Business process continuity",
+      "outcome": "Proven Ready",
+      "durationMin": 226,
+      "startedAt": "2026-09-18T10:54:06+00:00",
+      "evidenceItems": 21,
+      "hash": "sha256:4757507ed164d006a1e9\u2026"
+    }
+  ],
+  "evidenceItems": [
+    {
+      "item": "Drill plan v14 + policy decision",
+      "source": "Recovery Plan Agent",
+      "capturedAt": "2026-12-27T14:54:06+00:00",
+      "hash": "sha256:6a70c689c2b718a174bf\u2026"
+    },
+    {
+      "item": "Approval record (Service Owner, time-bounded)",
+      "source": "Governance workflow",
+      "capturedAt": "2026-12-27T14:47:06+00:00",
+      "hash": "sha256:8c9ac2d8bfa961b4a380\u2026"
+    },
+    {
+      "item": "Preflight checklist result",
+      "source": "Risk & Governance Agent",
+      "capturedAt": "2026-12-27T14:40:06+00:00",
+      "hash": "sha256:d95f31f806629218e6d6\u2026"
+    },
+    {
+      "item": "Action ledger with timestamps",
+      "source": "Drill Execution Agent",
+      "capturedAt": "2026-12-27T14:33:06+00:00",
+      "hash": "sha256:05c0941a0254e2efa350\u2026"
+    },
+    {
+      "item": "Restore integrity & consistency results",
+      "source": "Backup & Data Integrity Agent",
+      "capturedAt": "2026-12-27T14:26:06+00:00",
+      "hash": "sha256:c671637fc17eede51c19\u2026"
+    },
+    {
+      "item": "Business journey acceptance checks (6/6)",
+      "source": "Service Validation Agent",
+      "capturedAt": "2026-12-27T14:19:06+00:00",
+      "hash": "sha256:e11181dca6e1440fb99e\u2026"
+    },
+    {
+      "item": "RTO/RPO calculation (method + clock source)",
+      "source": "RTO/RPO Measurement Agent",
+      "capturedAt": "2026-12-27T14:12:06+00:00",
+      "hash": "sha256:a8c0e67478f8bc315a3f\u2026"
+    },
+    {
+      "item": "Challenge report \u2014 DNS counterexample",
+      "source": "Adversarial Challenge Agent",
+      "capturedAt": "2026-12-27T14:05:06+00:00",
+      "hash": "sha256:fd4dc7c8818b3f8f2ec8\u2026"
+    },
+    {
+      "item": "Remediation record + retest schedule",
+      "source": "Remediation Planner Agent",
+      "capturedAt": "2026-12-27T13:58:06+00:00",
+      "hash": "sha256:3b8ac436417f3b2d11ff\u2026"
+    },
+    {
+      "item": "Final Gate sign-off + assurance report",
+      "source": "Assurance & Reporting Agent",
+      "capturedAt": "2026-12-27T13:51:06+00:00",
+      "hash": "sha256:19b96c5d661b0991730e\u2026"
+    }
+  ],
+  "agents": [
+    "Resilience Orchestrator",
+    "Context & Inventory Agent",
+    "Business Impact & Objective Agent",
+    "Scenario Architect Agent",
+    "Recovery Plan Agent",
+    "Drill Execution Agent",
+    "Backup & Data Integrity Agent",
+    "Service Validation Agent",
+    "RTO/RPO Measurement Agent",
+    "Adversarial Challenge Agent",
+    "Verification & Evidence Agent",
+    "Risk & Governance Agent",
+    "Remediation Planner Agent",
+    "Assurance & Reporting Agent",
+    "Learning & Refinement Agent"
+  ]
+}

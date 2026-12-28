@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RESILION AI — Prove Recovery. Protect Continuity.</title>
+<meta name="description" content="RESILION AI is a governed multi-agent platform that proves, with evidence, whether your critical services can actually recover — before you need them to.">
+<link rel="icon" href="assets/shield-full.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="RESILION AI home">
+      <span class="shield-icon" aria-hidden="true"><img src="assets/shield-full.jpg" alt=""></span>
+      RESILION&nbsp;<span class="ai">AI</span>
+    </a>
+    <nav class="links" aria-label="Page sections">
+      <a href="#how">How it works</a><a href="#agents">Agents</a><a href="#compare">Vs. traditional</a>
+      <a href="#scenarios">Where it’s used</a><a href="#safety">Safety</a><a href="#faq">FAQ</a><a href="demo.html"><strong>Interactive demo →</strong></a>
+    </nav>
+    <a class="btn" href="#pilot">Request a pilot discussion</a>
+  </div>
+</header>
+
+<main id="main">
+<!-- 0 HERO -->
+<div class="hero dark" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">Disaster Recovery &amp; Business Continuity Assurance</p>
+      <h1>Your backup says “success”.<br>Would your business actually come back?</h1>
+      <p class="lead">RESILION AI is a team of specialist AI agents that keeps <strong>proving</strong> your critical services can recover — running safe, controlled recovery drills, measuring the results, challenging its own findings, and keeping the evidence.</p>
+      <p class="promise">“Recovery readiness is not an assumption or a document. It is a measurable, regularly proven capability.”</p>
+      <div class="cta-row">
+        <a class="btn" href="#pilot">Request a pilot discussion</a>
+        <a class="btn ghost" href="#how">See how it works ↓</a>
+      </div>
+      <p class="note">No new backup product to buy first — RESILION AI works alongside the tools you already have.</p>
+    </div>
+    <figure class="hero-img">
+      <img src="assets/dr-service.jpg" alt="Illustration: servers on fire on the left, a glowing shield protecting healthy cloud servers on the right, labelled DR SERVICE">
+      <figcaption style="padding:.6rem 1rem 1rem">Illustration, not a product screenshot: unproven recovery on the left, protected and proven recovery on the right.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<!-- 1 PROBLEM -->
+<section id="problem" aria-labelledby="problem-h">
+  <div class="wrap">
+    <p class="kicker">The problem</p>
+    <h2 id="problem-h">Most recovery plans look fine… until the day they’re needed</h2>
+    <p class="lead">A green dashboard icon is not the same thing as a recovered business service. These six gaps are how organisations discover — too late — that they couldn’t recover.</p>
+    <div class="grid g3">
+      <div class="card"><h3>“Backup succeeded” — but nobody tested the restore</h3><p>The saved data may be incomplete, unusable, encrypted with unavailable keys, or simply too slow to bring back.</p></div>
+      <div class="card"><h3>The DR plan describes a company that no longer exists</h3><p>Runbooks point to retired systems, old credentials and wrong dependencies, because nobody keeps checking them against reality.</p></div>
+      <div class="card"><h3>Recovery drills are rare, manual and expensive</h3><p>They need many specialists in a room, happen at most once a year, and leave patchy notes instead of evidence.</p></div>
+      <div class="card"><h3>RTO and RPO are promised, not measured</h3><p><strong>RTO</strong> = how quickly a service must be back. <strong>RPO</strong> = how much data loss is tolerable. Most organisations assert both; few have ever timed them.</p></div>
+      <div class="card"><h3>Hidden dependencies stay hidden</h3><p>A restored system can still fail because identity, DNS, network, a SaaS vendor or another team’s service wasn’t part of the plan.</p></div>
+      <div class="card"><h3>Testing itself can cause harm</h3><p>An uncontrolled failover test can disrupt the live business it was meant to protect — so tests get postponed, again.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 WHAT -->
+<section aria-labelledby="what-h" style="background:#fff">
+  <div class="wrap">
+    <p class="kicker">What RESILION AI is</p>
+    <h2 id="what-h">Not a bigger backup tool. A rehearsal team with receipts.</h2>
+    <p class="lead">Think of the difference between a fire-escape blueprint pinned to a wall and a building that runs a timed fire drill every month — and keeps the stopwatch readings. RESILION AI is the second one, for your IT services.</p>
+    <div class="grid g3">
+      <div class="card"><h3>It knows what matters</h3><p>It maps your critical services, their owners, data, dependencies and recovery targets (RTO/RPO) — and keeps that map current as things change.</p></div>
+      <div class="card"><h3>It runs safe drills</h3><p>Approved, isolated recovery tests — restore a database, rehearse a region loss, simulate ransomware recovery — with a human able to pause or abort at any moment.</p></div>
+      <div class="card"><h3>It proves it worked — or says it didn’t</h3><p>Timers run, data integrity is checked, the actual business journey is tested, an independent “challenger” tries to prove the result wrong, and every claim links to evidence.</p></div>
+    </div>
+    <details>
+      <summary>Technical detail: where it fits</summary>
+      <p>RESILION AI is an <strong>assurance layer</strong>, not a replacement. It reads from CMDB/service catalogues, cloud and virtualisation inventories, backup/replication systems, databases, observability tools, IAM and ITSM, and coordinates approved actions through scoped connectors. It never replaces those systems — it proves whether they work together when recovery is needed (PRD §3, §14).</p>
+    </details>
+  </div>
+</section>
+
+<!-- 3 HOW -->
+<section id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <p class="kicker">How it works</p>
+    <h2 id="how-h">One loop, eight stages — and a gate that can say “stop”</h2>
+    <p class="lead">Every cycle follows the same governed path. If any stage fails its check, the loop doesn’t improvise — it stops, records why, and creates a fix to retest.</p>
+    <img class="loop-img" src="assets/loop-diagram.png" alt="Diagram: RESILION AI Governed Recovery Assurance Loop — 01 Understand, 02 Decompose, 03 Plan, 04 Execute, 05 Challenge, 06 Verify, 07 Refine, 08 Final Gate. Every execution produces evidence; failed gates trigger remediation, re-planning, and controlled re-test.">
+    <div class="grid g4" style="margin-top:1rem">
+      <div class="stage"><span class="num">1</span><h3>Understand</h3><p>Learns the service, its business importance, recovery targets, current setup, past drills and how fresh the evidence is.</p><p class="out"><b>You get:</b> a confirmed scope — and an honest list of unknowns.</p></div>
+      <div class="stage"><span class="num">2</span><h3>Decompose</h3><p>Breaks the service and the failure scenario into parts, dependencies, recovery order and testable pass/fail checks.</p><p class="out"><b>You get:</b> a dependency map and a blast-radius assessment.</p></div>
+      <div class="stage"><span class="num">3</span><h3>Plan</h3><p>Chooses the drill type, recovery point, time window, safety checks, abort path and rollback — and obtains approvals.</p><p class="out"><b>You get:</b> a versioned drill plan with a policy decision.</p></div>
+      <div class="stage"><span class="num">4</span><h3>Execute</h3><p>Runs only the approved actions, inside the declared boundary, recording every step, timestamp and deviation.</p><p class="out"><b>You get:</b> a complete action ledger and raw evidence.</p></div>
+      <div class="stage"><span class="num">5</span><h3>Challenge</h3><p>A separate agent tries to <em>disprove</em> the success: missed dependencies? weak evidence? alternative failure paths?</p><p class="out"><b>You get:</b> counterexamples and gaps — before an auditor finds them.</p></div>
+      <div class="stage"><span class="num">6</span><h3>Verify</h3><p>Checks the evidence itself: provenance, integrity, completeness, and that RTO/RPO maths uses documented start/end points.</p><p class="out"><b>You get:</b> pass / partial / fail — with confidence and caveats.</p></div>
+      <div class="stage"><span class="num">7</span><h3>Refine</h3><p>Turns gaps into owned, dated fixes; updates runbooks and tests; schedules a retest of whatever failed or was weak.</p><p class="out"><b>You get:</b> a remediation plan, not a forgotten report.</p></div>
+      <div class="stage"><span class="num">8</span><h3>Final Gate</h3><p>Policy decides the assurance result. High-risk conclusions need an accountable human sign-off. Then the evidence pack is published and the next test is scheduled.</p><p class="out"><b>You get:</b> an audit-ready assurance result.</p></div>
+    </div>
+    <p class="pipeline"><b>The full pipeline:</b> Trigger → Discover &amp; reconcile → Rank by risk → Select scenario → Dependency closure → Readiness preflight → Policy/approval gate → Isolated or approved drill → Recovery actions → Technical checks → Data-integrity checks → Business-journey checks → Measure RTO/RPO → Independent challenge → Verify evidence → Triage gaps → Fix &amp; retest → Final assurance gate → Publish evidence pack → Schedule the next validation.</p>
+  </div>
+</section>
+
+<!-- 4 AGENTS -->
+<section id="agents" aria-labelledby="agents-h" style="background:#fff">
+  <div class="wrap">
+    <p class="kicker">Meet the agents</p>
+    <h2 id="agents-h">Fifteen specialists, one orchestrator — and brakes on all of them</h2>
+    <p class="lead">No single “super-agent”. Each agent has one job, limited permissions, and hands typed, checkable results to the next. A separate policy layer — not the AI — decides what is allowed.</p>
+    <div class="grid g2">
+      <div class="team card">
+        <h3>Understand the business</h3>
+        <div class="agent"><b>Resilience Orchestrator</b><span>Coordinates all agents, tracks the workflow, retries and escalations.</span><span class="guard">Cannot override policy or approve its own high-risk actions.</span></div>
+        <div class="agent"><b>Context &amp; Inventory Agent</b><span>Reconciles services, owners, regions and dependencies from your existing systems.</span><span class="guard">Read-only; flags conflicting sources instead of guessing.</span></div>
+        <div class="agent"><b>Business Impact &amp; Objective Agent</b><span>Turns business impact analysis into concrete RTO/RPO targets per scenario.</span><span class="guard">Ambiguous business targets need the service owner’s confirmation.</span></div>
+      </div>
+      <div class="team card">
+        <h3>Design a safe test</h3>
+        <div class="agent"><b>Scenario Architect Agent</b><span>Designs failure scenarios (region loss, corruption, ransomware…) with scope and prerequisites.</span><span class="guard">Designs only — has no execution authority.</span></div>
+        <div class="agent"><b>Recovery Plan Agent</b><span>Checks runbooks for stale steps, missing access, capacity or wrong recovery order.</span><span class="guard">Uses vault references only; never extracts credentials.</span></div>
+      </div>
+      <div class="team card">
+        <h3>Execute &amp; measure</h3>
+        <div class="agent"><b>Drill Execution Agent</b><span>Runs the approved drill steps through controlled connectors.</span><span class="guard">Allowlisted actions, scoped credentials, live kill switch.</span></div>
+        <div class="agent"><b>Backup &amp; Data Integrity Agent</b><span>Validates the restore point: integrity, consistency, completeness, usability.</span><span class="guard">Isolated restore target by default; validation is read-only where possible.</span></div>
+        <div class="agent"><b>Service Validation Agent</b><span>Proves the recovered service actually works: health checks and real user journeys.</span><span class="guard">Synthetic, non-production transactions by default.</span></div>
+        <div class="agent"><b>RTO/RPO Measurement Agent</b><span>Times the recovery and measures the data-loss window against targets.</span><span class="guard">Clock source and method recorded with every number.</span></div>
+      </div>
+      <div class="team card">
+        <h3>Assure, challenge &amp; improve</h3>
+        <div class="agent"><b>Adversarial Challenge Agent</b><span>Tries to falsify “we’re ready” claims and hunt for missed dependencies.</span><span class="guard">Independent from execution and from final approval.</span></div>
+        <div class="agent"><b>Verification &amp; Evidence Agent</b><span>Validates evidence provenance, completeness and reproducibility.</span><span class="guard">Can reject unsupported claims; cannot alter source evidence.</span></div>
+        <div class="agent"><b>Risk &amp; Governance Agent</b><span>Checks blast radius, approvals, change windows and exceptions.</span><span class="guard">Fail-closed: when in doubt, the drill does not run.</span></div>
+        <div class="agent"><b>Remediation Planner Agent</b><span>Prioritises gaps into an owned, dated fix list.</span><span class="guard">Recommends only — changes need separate approval.</span></div>
+        <div class="agent"><b>Assurance &amp; Reporting Agent</b><span>Builds executive scorecards and audit-ready evidence packs.</span><span class="guard">Every score shows its evidence, age and limitations.</span></div>
+        <div class="agent"><b>Learning &amp; Refinement Agent</b><span>Proposes improved scenarios and runbooks from drill outcomes.</span><span class="guard">Versioned changes; a human reviews before publishing.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 COMPARE -->
+<section id="compare" aria-labelledby="compare-h">
+  <div class="wrap">
+    <p class="kicker">An honest comparison</p>
+    <h2 id="compare-h">RESILION AI vs. the traditional ways of “being ready”</h2>
+    <p class="lead">This is a capability comparison from the product requirements — not a benchmark. Notice the pattern: traditional tools each prove one small thing. RESILION AI connects them into one evidence-backed answer.</p>
+    <div class="table-scroll">
+      <table>
+        <caption>How each approach answers “could we recover?”</caption>
+        <thead><tr><th scope="col">Question</th><th scope="col">Backup dashboard</th><th scope="col">Static DR document</th><th scope="col">Annual manual drill</th><th scope="col">Generic AI assistant</th><th scope="col">RESILION AI</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">How do we know recovery works?</th><td>Backup jobs finished</td><td>Someone wrote a plan</td><td>It worked once, last year</td><td>It sounds confident</td><td class="resilion">Recent drill evidence, checked and challenged</td></tr>
+          <tr><th scope="row">Is the restore itself tested?</th><td><span class="no">✗ Usually not</span></td><td><span class="no">✗ Assumed</span></td><td><span class="part">◐ Sometimes</span></td><td><span class="no">✗ Cannot</span></td><td class="resilion"><span class="yes">✓</span> Integrity, consistency &amp; completeness checks</td></tr>
+          <tr><th scope="row">Are RTO/RPO measured?</th><td><span class="no">✗</span></td><td><span class="no">✗ Targets only</span></td><td><span class="part">◐ Roughly</span></td><td><span class="no">✗</span></td><td class="resilion"><span class="yes">✓</span> Timed, per objective, with method recorded</td></tr>
+          <tr><th scope="row">Hidden dependencies found?</th><td><span class="no">✗</span></td><td><span class="no">✗ Goes stale</span></td><td><span class="part">◐ If lucky</span></td><td><span class="no">✗ Guesses</span></td><td class="resilion"><span class="yes">✓</span> Dependency graph + adversarial challenge</td></tr>
+          <tr><th scope="row">Business journey verified?</th><td><span class="no">✗ Servers don’t equal service</span></td><td><span class="no">✗</span></td><td><span class="part">◐ Partially</span></td><td><span class="no">✗</span></td><td class="resilion"><span class="yes">✓</span> Synthetic transactions &amp; owner acceptance</td></tr>
+          <tr><th scope="row">Safe to run often?</th><td>—</td><td>—</td><td><span class="part">◐ Risky &amp; costly</span></td><td><span class="no">✗ No guardrails</span></td><td class="resilion"><span class="yes">✓</span> Isolated by default, approvals, abort &amp; rollback</td></tr>
+          <tr><th scope="row">Audit-ready evidence?</th><td><span class="part">◐ Job logs only</span></td><td><span class="no">✗ The document itself</span></td><td><span class="part">◐ Patchy notes</span></td><td><span class="no">✗ Unverifiable</span></td><td class="resilion"><span class="yes">✓</span> Evidence pack: timestamps, hashes, approvals, limits</td></tr>
+          <tr><th scope="row">What happens when something fails?</th><td>Retry the job</td><td>Edit the document</td><td>Note it in a report</td><td>Apologise</td><td class="resilion">Owned, dated remediation + scheduled retest</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 6 CAPABILITIES -->
+<section aria-labelledby="cap-h" style="background:#fff">
+  <div class="wrap">
+    <p class="kicker">Capabilities</p>
+    <h2 id="cap-h">Six things it does for you</h2>
+    <p class="lead">Badges show the delivery roadmap honestly: <strong>MVP</strong> capabilities come first in the pilot; <strong>Later</strong> ones follow in subsequent releases (PRD §17).</p>
+    <div class="grid g3">
+      <div class="card"><span class="tag">MVP</span><h3>Know what you have</h3><p>Discovers services, owners, tiers, data stores and recovery targets from your CMDB, cloud, backup and monitoring systems — and flags unknowns instead of hiding them.</p></div>
+      <div class="card"><span class="tag">MVP</span><h3>Know what depends on what</h3><p>Builds the service dependency graph — infrastructure, data, identity, network, DNS, SaaS, business workflows — and spots single points of failure.</p></div>
+      <div class="card"><span class="tag">MVP</span><h3>Design safe tests</h3><p>A scenario library with defined scope, prerequisites, expected outcomes and safety conditions. Runbooks are checked for drift before anyone relies on them.</p></div>
+      <div class="card"><span class="tag">MVP</span><h3>Run controlled drills</h3><p>From tabletop exercises to isolated restore tests and approved failover rehearsals — every action logged, a kill switch always available.</p></div>
+      <div class="card"><span class="tag">MVP</span><h3>Measure, don’t assert</h3><p>Actual recovery time (RTO) and data-loss window (RPO) from recorded timestamps, plus data-integrity and business-journey acceptance checks.</p></div>
+      <div class="card"><span class="tag">Later · P1</span><h3>Improve continuously</h3><p>Risk-based drill scheduling, what-if loss simulations, regulatory mapping and governed learning from every drill outcome.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 SCENARIOS -->
+<section id="scenarios" aria-labelledby="scen-h">
+  <div class="wrap">
+    <p class="kicker">Where it can be used</p>
+    <h2 id="scen-h">Nine failure stories it can rehearse — safely</h2>
+    <p class="lead">Each scenario carries its own safety posture. The dangerous-sounding ones start as simulations or in isolated environments — never as surprises in production.</p>
+    <div class="grid g3">
+      <div class="card"><span class="tag">Data</span><h3>Backup restore test</h3><p>Restore a protected database or file set to an isolated target. Checks integrity, completeness and whether the application can actually use the data.</p></div>
+      <div class="card"><span class="tag">Data</span><h3>Data corruption recovery</h3><p>Recover from accidental deletion or logical corruption to a clean point in time — on synthetic or cloned data.</p></div>
+      <div class="card"><span class="tag">Infrastructure</span><h3>Infrastructure loss</h3><p>Servers, hosts or storage fail. Are replacement resources provisioned in the right order, with the right capacity?</p></div>
+      <div class="card"><span class="tag">Infrastructure</span><h3>Regional outage</h3><p>The primary cloud region disappears. Tabletop first, then an isolated rehearsal in the secondary region: replication lag, DNS, identity, network, capacity.</p></div>
+      <div class="card"><span class="tag">Cyber</span><h3>Ransomware / compromise recovery</h3><p>Rebuild clean systems and data in an isolated clean room — with security approval, secret rotation and trust rebuilt step by step.</p></div>
+      <div class="card"><span class="tag">Cyber</span><h3>Identity disruption</h3><p>The identity provider or privileged-access path fails. Does the break-glass process work, with least privilege and a clean audit trail?</p></div>
+      <div class="card"><span class="tag">Business</span><h3>Network / DNS failure</h3><p>Fault injection in an isolated environment: routing, DNS, firewall and endpoint reachability for every critical dependency.</p></div>
+      <div class="card"><span class="tag">Business</span><h3>Business process continuity</h3><p>It’s not enough that servers are up: can customers still order, pay, claim or get served? Tested with synthetic accounts and transactions.</p></div>
+      <div class="card"><span class="tag">Business</span><h3>Third-party / SaaS failure</h3><p>A critical vendor endpoint goes down. Is there a fallback, a queue, a manual continuity process — rehearsed before it’s needed for real?</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 WALKTHROUGH -->
+<section aria-labelledby="walk-h" style="background:#fff">
+  <div class="wrap">
+    <p class="kicker">Worked example (illustrative, from the PRD)</p>
+    <h2 id="walk-h">“Ready with Conditions” — and why that honesty matters</h2>
+    <p class="lead">A Tier-1 <strong>Customer Order Management</strong> service rehearses losing its primary region. Here is how one drill flows through the loop:</p>
+    <div class="timeline">
+      <div class="tstep"><p class="when">Targets set by the business</p><p class="metric">90<small> min RTO</small> · 15<small> min RPO</small></p><p>Maximum tolerable recovery time and data loss, agreed with the service owner before the drill.</p></div>
+      <div class="tstep"><p class="when">Measured in the drill</p><p class="metric">74<small> min</small> · 8<small> min</small></p><p>Both objectives met <em>in this scenario</em> — timed from recorded events, not estimated afterwards.</p></div>
+      <div class="tstep"><p class="when">Service &amp; data checks</p><p class="metric">Passed</p><p>Application healthy; synthetic order creation, status lookup and downstream queue checks pass; restore integrity verified.</p></div>
+      <div class="tstep"><p class="when">Challenge agent strikes</p><p class="metric">1 gap found</p><p>A DNS dependency was missing from the runbook. Plan updated, retest scheduled — and the status stays conditional.</p></div>
+    </div>
+    <p style="margin-top:1rem"><strong>Final result: Ready with Conditions</strong> — scoped to this scenario and this evidence window, with the DNS fix owned and dated. That is the point: an honest “mostly, except this” beats a confident green tick.</p>
+  </div>
+</section>
+
+<!-- 9 SAFETY -->
+<section id="safety" aria-labelledby="safe-h">
+  <div class="wrap">
+    <p class="kicker">Safety &amp; human control</p>
+    <h2 id="safe-h">Agents work inside guardrails. Humans hold the keys.</h2>
+    <p class="lead">RESILION AI is designed to fail closed: if scope, permission or evidence is unclear, the drill stops — it never improvises around a safety check.</p>
+    <div>
+      <div class="tier"><span class="t">Tier 0 — Observe</span><p>Reads inventories and past results. No changes to anything.</p></div>
+      <div class="tier"><span class="t">Tier 1 — Recommend</span><p>Drafts scenarios, runbooks and fixes for human review.</p></div>
+      <div class="tier"><span class="t">Tier 2 — Execute bounded tests</span><p>Runs pre-approved, isolated, reversible drills inside an agreed window.</p></div>
+      <div class="tier"><span class="t">Tier 3 — Controlled production rehearsal</span><p>Limited production-adjacent tests: formal change approval, dual control, live supervision, verified rollback.</p></div>
+      <div class="tier"><span class="t">Tier 4 — Emergency support</span><p>Guided actions and evidence during a real incident, under an incident commander. Never unsupervised destructive action.</p></div>
+    </div>
+    <details>
+      <summary>Technical detail: safety mechanics</summary>
+      <ul>
+        <li>Read-only discovery and isolated recovery targets by default; production impact requires explicit change approval.</li>
+        <li>Role-based access, separation of duties, dual approval for high-risk actions, time-limited (short-lived) credentials from a secrets vault — secret values never appear in prompts, logs or reports.</li>
+        <li>Connector allowlists, environment labels, network egress controls, resource quotas, sandboxing.</li>
+        <li>Preflight verifies scope, target, capacity, dependencies, change window, abort path, rollback and notifications before anything runs.</li>
+        <li>Emergency stop pauses agent activity, revokes temporary credentials and preserves an incident record.</li>
+        <li>Every plan, approval, action, result and override is timestamped and attributable; AI suggestions are labelled as suggestions, distinct from observed facts and human decisions.</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<!-- 10 JUDGEMENT -->
+<section aria-labelledby="judge-h" style="background:#fff">
+  <div class="wrap">
+    <p class="kicker">How readiness is judged</p>
+    <h2 id="judge-h">No single magic score — five honest statuses</h2>
+    <p class="lead">A single “resilience score” would hide exactly what matters. RESILION AI shows eight dimensions (recovery execution, data recoverability, service recovery, RTO, RPO, dependency coverage, evidence freshness, governance), each tied to its evidence date and limits — then rolls them into one of five plain-language statuses:</p>
+    <div class="grid g2">
+      <div class="status s-green"><b>● Proven Ready</b><p>Required assertions pass, evidence is valid and current, objectives met, no material blocker open.</p></div>
+      <div class="status s-amber"><b>● Ready with Conditions</b><p>Core recovery passes, but limited gaps, approved exceptions or scoped caveats remain (like our DNS example).</p></div>
+      <div class="status s-grey"><b>● Not Proven</b><p>Evidence is missing, stale or partial. Not a failure claim — readiness is simply unverified.</p></div>
+      <div class="status s-red"><b>● Recovery Failed</b><p>One or more critical checks — recovery, data integrity, service acceptance or objectives — actually fail.</p></div>
+      <div class="status s-block"><b>● Drill Blocked / Aborted</b><p>Safety, policy or preflight stopped the test before it could prove anything. The blocker becomes a tracked fix.</p></div>
+      <div class="status"><b>The enemy: “false green”</b><p>A confident success status despite failed or missing evidence. RESILION AI’s challenge and verification agents exist specifically to drive this to zero.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 WHO + 12 ROADMAP -->
+<section aria-labelledby="who-h">
+  <div class="wrap">
+    <p class="kicker">Who it helps</p>
+    <h2 id="who-h">One evidence trail, seven different questions answered</h2>
+    <div class="grid g3">
+      <div class="card"><h3>CIO / CTO / Risk leaders</h3><p>“Where are we exposed?” Portfolio readiness, trends and board-ready evidence — driven by drill results, not self-attestation.</p></div>
+      <div class="card"><h3>DR &amp; Business Continuity leads</h3><p>“Would my plan actually run?” Scenario library, drill calendar, runbook validation and measured RTO/RPO attainment.</p></div>
+      <div class="card"><h3>SRE &amp; Infrastructure teams</h3><p>“Can we rehearse without breaking production?” Dependency graph, preflight checks, abort/rollback and a full action ledger.</p></div>
+      <div class="card"><h3>Database &amp; Data Protection leads</h3><p>“Is the restore point usable?” Integrity, consistency and completeness evidence for any chosen recovery point.</p></div>
+      <div class="card"><h3>Application &amp; service owners</h3><p>“Does my service — and my customers’ journey — work after recovery?” Function-level acceptance tests with clear ownership of gaps.</p></div>
+      <div class="card"><h3>Security, compliance &amp; auditors</h3><p>“Show me.” Policy controls, approval records and an immutable evidence pack that traces every claim back to a test.</p></div>
+    </div>
+    <h2 style="margin-top:3rem">Roadmap &amp; integrations</h2>
+    <div class="grid g4">
+      <div class="card"><span class="tag">Pilot / MVP</span><p>Service inventory, tiers &amp; RTO/RPO, dependency map, isolated restore validation, manual approvals, evidence repository, readiness dashboard. Exit test: at least one end-to-end restore drill per pilot tier with zero safety violations.</p></div>
+      <div class="card"><span class="tag">Release 1</span><p>Multi-step drills, service acceptance tests, ITSM integration, drill scheduling, remediation board, executive reporting, evidence-freshness alerts.</p></div>
+      <div class="card"><span class="tag later">Release 2</span><p>Regional rehearsals, advanced dependency intelligence, what-if simulation, risk-based prioritisation, configurable regulatory mappings.</p></div>
+      <div class="card"><span class="tag later">Release 3</span><p>Portfolio optimisation, governed learning loops, broader connectors, continuity automation, resilience forecasting.</p></div>
+    </div>
+    <p style="margin-top:1.2rem"><strong>Works alongside:</strong> CMDB &amp; service catalogues · cloud &amp; virtualisation · backup &amp; replication · databases · observability · IAM &amp; secrets vaults · ITSM &amp; change management · BCM/risk tools · Teams, Slack &amp; email.</p>
+  </div>
+</section>
+
+<!-- 13 GLOSSARY + FAQ -->
+<section id="faq" aria-labelledby="faq-h" style="background:#fff">
+  <div class="wrap">
+    <p class="kicker">Plain-English glossary &amp; honest limits</p>
+    <h2 id="faq-h">Words you’ll see — and what RESILION AI does <em>not</em> claim</h2>
+    <dl>
+      <div><dt>RTO — Recovery Time Objective</dt><dd>The target maximum time to restore a service after failure. RESILION AI measures your actual time against it.</dd></div>
+      <div><dt>RPO — Recovery Point Objective</dt><dd>The maximum tolerable data-loss window — i.e. how old your recovered data may be. Measured, not assumed.</dd></div>
+      <div><dt>BIA — Business Impact Analysis</dt><dd>The exercise that decides which services matter most, and how much downtime or data loss the business can tolerate.</dd></div>
+      <div><dt>Evidence freshness</dt><dd>How recently a “we can recover” claim was backed by a real, successful test. Stale evidence quietly downgrades confidence.</dd></div>
+      <div><dt>False green</dt><dd>Claiming readiness when evidence is failed, missing or invalid. The failure mode this product is built to eliminate.</dd></div>
+      <div><dt>Final Gate</dt><dd>The policy-controlled decision point that publishes an assurance result — or blocks it and sends it back for fixes.</dd></div>
+    </dl>
+    <details>
+      <summary>FAQ — the straight answers</summary>
+      <p><strong>Does it replace our backup, CMDB or ITSM?</strong> No. It integrates with them and proves they work together. Replacing them is an explicit non-goal.</p>
+      <p><strong>Can the AI fail over production on its own?</strong> No. Unapproved production failover and destructive testing are non-goals. High-impact actions need formal change approval and dual control; drills default to isolated environments.</p>
+      <p><strong>Does a “Proven Ready” result guarantee recovery?</strong> No — and the product says so. Assurance is scoped to the tested scenario, the evidence window and stated limitations. Untested scenarios make no promise.</p>
+      <p><strong>Is this certified for ISO 22301 / NIST?</strong> Evidence can be mapped to ISO 22301, NIST contingency planning and sector controls configurably. Mapping is not certification, and the site doesn’t claim otherwise.</p>
+      <p><strong>What’s still undecided?</strong> Deployment model (SaaS vs private vs customer-managed), per-service autonomy levels, and which regulatory mappings matter first — all set with the customer during discovery.</p>
+    </details>
+  </div>
+</section>
+</main>
+
+<!-- 14 CLOSE -->
+<footer id="pilot">
+  <div class="wrap">
+    <div>
+      <div>
+        <p class="kicker">Start with a pilot</p>
+        <h2>Prove one critical service first.</h2>
+        <p>The pilot maps your critical services, runs at least one end-to-end isolated restore drill per selected tier, and hands you the evidence pack — with findings owned and dated. If recovery can’t be proven, you’ll know exactly what to fix, before a real incident tells you.</p>
+        <p><a class="btn" href="mailto:?subject=RESILION%20AI%20pilot%20discussion&amp;body=Hello%2C%20we%27d%20like%20to%20discuss%20a%20RESILION%20AI%20pilot%20for%20our%20critical%20services.">Request a pilot discussion</a></p>
+        <p class="fine" style="border:0;padding:0;margin:.6rem 0 0">Add your pilot contact address to this button’s link before publishing.</p>
+      </div>
+    </div>
+    <p class="fine">RESILION AI — concept introduction based on Product Requirements Document v1.0. Illustrations are explanatory artwork, not product screenshots or customer results. RESILION AI is a proposed product identity; trademark, domain and company-name availability should be checked before commercial use. Assurance results are scoped to tested scenarios and evidence; they are not guarantees of recovery.</p>
+  </div>
+</footer>
+</body>
+</html>
